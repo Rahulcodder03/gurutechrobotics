@@ -47,19 +47,21 @@ export default function Footer() {
           <ul className="space-y-3 text-gray-400 text-sm">
 
             <li className="flex items-center gap-2">
-              <FaPhoneAlt className="text-green-400" />
-              +91 9131872190
+               <a href="tel:+919131872190" className="flex items-center gap-2 hover:text-orange-500">
+              <FaPhoneAlt className="text-green-400"/> +91 9131872190
+            </a>
+            
             </li>
 
             <li className="flex items-center gap-2">
               <FaMapMarkerAlt className="text-red-400" />
-              Indore, Madhya Pradesh, India
+            📍 325/A ,Shagun Tower,Vijay Nagar, Indore, Madhya Pradesh, India
             </li>
 
             <li className="flex items-center gap-2">
               <FaWhatsapp className="text-green-500" />
               <a
-                href="https://wa.me/919111423264"
+                href="https://wa.me/919131872190"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-white"

@@ -10,7 +10,7 @@ export default function About() {
         </h1>
         <p className="text-gray-400 max-w-2xl mx-auto">
           Building future innovators through practical robotics and technology education.
-        </p>
+        </p>å
       </section>
 
       {/* INTRO SECTION */}

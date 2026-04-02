@@ -22,7 +22,10 @@ export default function Contact() {
           <div className="bg-gray-50 p-8 rounded-2xl shadow-md">
             <FaPhoneAlt className="text-3xl text-blue-600 mx-auto mb-4" />
             <h3 className="font-semibold mb-2">Call Us</h3>
-            <p className="text-gray-600">+91 9131872190</p>
+            <a href="tel:+919131872190" className="flex items-center gap-20 hover:text-orange-500">
+              <FaPhoneAlt className="text-green-400" /> +91 9131872190
+            </a>
+
           </div>
 
           <div className="bg-gray-50 p-8 rounded-2xl shadow-md">
@@ -34,7 +37,7 @@ export default function Contact() {
           <div className="bg-gray-50 p-8 rounded-2xl shadow-md">
             <FaMapMarkerAlt className="text-3xl text-purple-600 mx-auto mb-4" />
             <h3 className="font-semibold mb-2">Location</h3>
-            <p className="text-gray-600">Your City, India</p>
+            <p className="text-gray-600"> 📍 325/A ,Shagun Tower,Vijay Nagar, Indore, Madhya Pradesh, India</p>
           </div>
 
         </div>
@@ -53,7 +56,7 @@ export default function Contact() {
         </div>
       </section>
 
-     
+
 
       {/* WHATSAPP CTA */}
       <section className="bg-gradient-to-r from-green-500 to-emerald-500 py-20 text-white text-center">
