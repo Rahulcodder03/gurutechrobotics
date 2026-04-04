@@ -61,6 +61,7 @@ export default function Achievements() {
     "/achs-m.JPG",
     "/achs-j.JPG",
     "/2024.jpg",
+    "/gold.JPG",
     "/award.JPG"
   ];
 

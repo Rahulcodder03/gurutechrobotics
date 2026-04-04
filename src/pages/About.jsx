@@ -128,7 +128,7 @@ export default function About() {
           >
             <div className="w-80 h-80 rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src="/images/nijman.jpg"
+                src="/images/nijman.jpeg"
                 alt="Founder GURUTECH Robotics Academy Indore"
                 className="w-full h-full object-cover"
               />

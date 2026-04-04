@@ -10,11 +10,6 @@ import Admissions from "./pages/Admissions";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import WhatsappFloat from "./components/WhatsappFloat";
-import Admin from "./pages/Admin";
-import AdminLogin from "./pages/AdminLogin";
-import AdminDashboard from "./pages/AdminDashboard";
-
-
 
 export default function App() {
   return (
@@ -24,16 +19,18 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
 
+        {/* ✅ FIX: Direct achievements route */}
+        <Route path="/achievements" element={<Achievements />} />
+
         <Route path="/portfolio" element={<Portfolio />} />
-        <Route path="/portfolio/achievements" element={<Achievements />} />
         <Route path="/portfolio/gallery" element={<Gallery />} />
         <Route path="/portfolio/projects" element={<Projects />} />
+
         <Route path="/admissions" element={<Admissions />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/admin" element={<Admin />} />
-        <Route path="/admin-login" element={<AdminLogin />} />
-        <Route path="/admin" element={<AdminDashboard />} />
+
+        
 
       </Routes>
 

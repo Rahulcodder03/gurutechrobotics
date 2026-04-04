@@ -29,9 +29,11 @@ export default function Contact() {
           </div>
 
           <div className="bg-gray-50 p-8 rounded-2xl shadow-md">
-            <FaEnvelope className="text-3xl text-cyan-600 mx-auto mb-4" />
-            <h3 className="font-semibold mb-2">Email</h3>
-            <p className="text-gray-600">info@gurutechrobotics.com</p>
+            <a href="mailto:errahulrobotics@gmail.com">
+              <FaEnvelope className="text-3xl text-cyan-600 mx-auto mb-4" />
+              <h3 className="font-semibold mb-2">Email</h3>
+              <p className="text-gray-600">errahulrobotics@gmail.com</p>
+            </a>
           </div>
 
           <div className="bg-gray-50 p-8 rounded-2xl shadow-md">

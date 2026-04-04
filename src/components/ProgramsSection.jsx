@@ -1,4 +1,6 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 export default function ProgramsSection() {
   return (
@@ -90,15 +92,17 @@ export default function ProgramsSection() {
         </div>
 
         {/* Certification Block */}
-        <div className="mt-28 bg-gradient-to-r from-blue-600/20 to-cyan-400/20 border border-white/10 rounded-3xl p-16 text-center backdrop-blur-xl">
-          <h3 className="text-3xl font-bold mb-6">
-            Certification & Recognition
-          </h3>
-          <p className="text-gray-300 max-w-3xl mx-auto">
-            Students receive official Gurutech Robotics Certification validating
-            their technical expertise and real-world project skills.
-          </p>
-        </div>
+        <Link to="/achievements">
+          <div className="mt-28 bg-gradient-to-r from-blue-600/20 to-cyan-400/20 border border-white/10 rounded-3xl p-16 text-center backdrop-blur-xl cursor-pointer hover:scale-[1.02] transition duration-300">
+            <h3 className="text-3xl font-bold mb-6">
+              Certification & Recognition
+            </h3>
+            <p className="text-gray-300 max-w-3xl mx-auto">
+              Students receive official Gurutech Robotics Certification validating
+              their technical expertise and real-world project skills.
+            </p>
+          </div>
+        </Link>
 
         {/* Learning Outcomes */}
         <div className="mt-28 text-center">
@@ -118,7 +122,7 @@ export default function ProgramsSection() {
 
 
 
-  
+
 
 
         {/* Premium CTA */}
@@ -134,7 +138,7 @@ export default function ProgramsSection() {
           >
             Start Your Robotics Journey 🚀
           </button>
-          
+
         </div>
 
       </div>
